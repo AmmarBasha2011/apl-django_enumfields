@@ -1,20 +1,21 @@
 {
- "name": "django_enumfields",
- "package": "django-enumfields",
- "version": "1.0.0",
- "title": "مكتبة django_enumfields للغة APL",
- "description": "مكتبة enumfields للغة APL. كلمات عربية للغة APL تلف حزمة enumfields.",
- "entry": "django_enumfields_funcs.py",
- "license": "PSF-2.0",
- "python": ">=3.9",
- "requires": [
-  "django-enumfields"
- ],
- "libraries": [],
- "keywords": [
-  "apl",
-  "arabic",
-  "django_enumfields"
- ],
- "homepage": "https://github.com/AmmarBasha2011/apl-django_enumfields"
+  "name": "django_enumfields",
+  "package": "django-enumfields",
+  "version": "1.0.0",
+  "title": "مكتبة django_enumfields للغة APL",
+  "description": "مكتبة enumfields للغة APL. كلمات عربية للغة APL تلف حزمة enumfields.",
+  "entry": "django_enumfields_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-enumfields",
+    "django"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django_enumfields"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django_enumfields"
 }
